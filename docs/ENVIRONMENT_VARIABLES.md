@@ -35,6 +35,10 @@ Set these in `.env`:
 - `ASTERISK_ARI_USERNAME` / `ASTERISK_ARI_PASSWORD`: ARI credentials (secrets).
 - `ASTERISK_UID` / `ASTERISK_GID`: align container permissions with your Asterisk user/group (needed for shared media mounts on some hosts).
 
+SIP trunk usernames/passwords are not AAVA environment variables. Configure those in Asterisk/FreePBX
+(`Connectivity -> Trunks` or PJSIP/SIP config), then point AAVA at the PBX through ARI. For a laptop
+Docker topology, see [Laptop Docker + SIP Trunk Setup](DOCKER_LAPTOP_SIP_TRUNK_SETUP.md).
+
 ### Provider credentials (env-only)
 
 Provider `api_key` values in YAML are intentionally ignored for safety; set keys in `.env` instead:

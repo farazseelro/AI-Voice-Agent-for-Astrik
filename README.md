@@ -49,6 +49,7 @@ Get the **Admin UI running in 2 minutes**.
 
 For a complete **first successful call** walkthrough (dialplan + transport selection + verification), see:
 - **[Installation Guide](docs/INSTALLATION.md)**
+- **[Laptop Docker + SIP Trunk Setup](docs/DOCKER_LAPTOP_SIP_TRUNK_SETUP.md)**
 - **[Transport Compatibility](docs/Transport-Mode-Compatibility.md)**
 
 ### 1. Run Pre-flight Check (Required)
