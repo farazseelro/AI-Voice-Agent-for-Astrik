@@ -252,6 +252,10 @@ The Setup Wizard will:
 
 See [Admin UI Setup Guide](../admin_ui/UI_Setup_Guide.md) for detailed instructions.
 
+If you are running Docker on a laptop and plan to use carrier SIP trunk credentials, follow the
+[Laptop Docker + SIP Trunk Setup](DOCKER_LAPTOP_SIP_TRUNK_SETUP.md) guide first. SIP trunk
+credentials belong in Asterisk/FreePBX; AAVA only needs ARI credentials and AI provider keys.
+
 ---
 
 ### Path B: CLI Quickstart (Alternative)

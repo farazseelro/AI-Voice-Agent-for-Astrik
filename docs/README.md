@@ -4,6 +4,7 @@
 
 - **[Quick Start Guide](../README.md)** - Get started in 10 minutes
 - **[Installation Guide](INSTALLATION.md)** - Complete setup instructions
+- **[Laptop Docker + SIP Trunk Setup](DOCKER_LAPTOP_SIP_TRUNK_SETUP.md)** - Run AAVA on a laptop while keeping SIP trunk credentials in Asterisk/FreePBX
 - **[Admin UI Guide](ADMIN_UI_GUIDE.md)** - Web interface for configuration and monitoring
 - **[FreePBX Integration Guide](FreePBX-Integration-Guide.md)** - Dialplan and queue configuration
 - **[Outbound Calling (Alpha)](OUTBOUND_CALLING.md)** - Scheduled outbound campaigns, voicemail drop, consent gate
